@@ -24,7 +24,6 @@ const ARCH_LIST_MAINLINE: &[&str] = &[
     "ppc64el",
     "loongarch64",
     "loongson3",
-    "mips64r6el",
     "riscv64",
     "all",
 ];
